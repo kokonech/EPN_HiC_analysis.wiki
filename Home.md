@@ -9,3 +9,11 @@ https://tinyurl.com/yz2x4lhu ITGA6 focus (per sample tracks)
 https://tinyurl.com/yh2nphf7 ARL4C focus (per sample tracks)
 
 
+### JuiceBox ouptut files
+
+Available for each tumor sample upon request
+
+
+
+
+
